@@ -1,0 +1,10 @@
+print("=== THE STUDENT INFORMATION ===")
+print("1.Add Student")
+print("2.search Student")
+print("3.update Student")
+print("4.Delete Student")
+print("5.EXIT")
+#num=input(int())
+#print("Enter your choice:")#,num)
+num=int(input("Enter your choice:"))
+#print(num)1
